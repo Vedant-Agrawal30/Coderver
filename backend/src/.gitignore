@@ -2,8 +2,6 @@
 node_modules/
 
 # Environment files
-.env
-
 # Optional (logs, cache, build)
 *.log
 dist/
